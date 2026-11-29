@@ -45,7 +45,8 @@ ReXo Comment Exporter & Giveaway is a desktop Chrome/Edge extension for managing
 1. Download and extract the ZIP from **Releases**, or download the repository using **Code → Download ZIP**.
 2. Open `chrome://extensions` in Chrome or `edge://extensions` in Edge.
 3. Enable **Developer mode** and click **Load unpacked**.
-4. If you downloaded or cloned the repository, open the extracted project and select its **`extension/` folder** (for example, `github-ready/extension`). **Do not select the parent project folder.** The selected folder must directly contain `manifest.json`.
+4. If you downloaded or cloned the repository, open the extracted project and select its **`extension/` folder** (for example, `Instagram-comment-exporter-giveaway
+/extension`). **Do not select the parent project folder.** The selected folder must directly contain `manifest.json`.
 5. Pin the RX icon from the browser’s Extensions menu.
 
 **Standalone Release ZIP:** if the extracted ZIP already has `manifest.json` directly inside it, select that extracted folder instead; there is no additional `extension/` subfolder in the standalone package.
