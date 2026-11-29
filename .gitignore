@@ -1,0 +1,20 @@
+# Local tools and editor metadata.
+node_modules/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+
+# Generated release archives are attached to GitHub Releases.
+dist/
+
+# User exports, secrets and local account data do not belong in source control.
+.env
+.env.*
+*.har
+Instagram-*.xlsx
+Comments-*.xlsx
+Winners-*.xlsx
+ReXoComments-*.json
