@@ -42,10 +42,13 @@ ReXo Comment Exporter & Giveaway is a desktop Chrome/Edge extension for managing
 
 ## Installation
 
-1. Download the ZIP asset from **Releases** and extract it. Alternatively, clone this repository and use the `extension/` folder.
-2. Open `chrome://extensions` or `edge://extensions`.
-3. Enable **Developer mode**, select **Load unpacked**, and choose the folder containing `manifest.json`.
-4. Pin the RX icon from the browser’s Extensions menu.
+1. Download and extract the ZIP from **Releases**, or download the repository using **Code → Download ZIP**.
+2. Open `chrome://extensions` in Chrome or `edge://extensions` in Edge.
+3. Enable **Developer mode** and click **Load unpacked**.
+4. If you downloaded or cloned the repository, open the extracted project and select its **`extension/` folder** (for example, `github-ready/extension`). **Do not select the parent project folder.** The selected folder must directly contain `manifest.json`.
+5. Pin the RX icon from the browser’s Extensions menu.
+
+**Standalone Release ZIP:** if the extracted ZIP already has `manifest.json` directly inside it, select that extracted folder instead; there is no additional `extension/` subfolder in the standalone package.
 
 To update: export a JSON backup, replace the files, click Reload for the extension, then refresh existing Instagram tabs. Reloading the extension starts a new temporary workspace.
 
