@@ -5,11 +5,11 @@
   <p>خروجی Excel و JSON · شرط‌های قابل‌تنظیم · سقف شانس · فارسی و انگلیسی</p>
   <p><a href="README.md">English</a> · <strong>فارسی</strong></p>
   <p>
-    <img alt="نسخه ۳.۳.۱" src="https://img.shields.io/badge/version-3.3.1-7054d8" />
+    <img alt="نسخه ۱.۰.۰" src="https://img.shields.io/badge/version-1.0.0-7054d8" />
     <img alt="Manifest V3" src="https://img.shields.io/badge/Chrome-Manifest_V3-4285f4" />
-    <img alt="مجوز MIT" src="https://img.shields.io/badge/license-MIT-29a383" />
+    <img alt="مجوز اختصاصی استفادهٔ رایگان" src="https://img.shields.io/badge/license-Custom_Free_Use-7054d8" />
   </p>
-  <p><a href="https://github.com/alirexo/instagram-comment-exporter-giveaway/releases/tag/v3.3.1">دانلود نسخهٔ آماده</a> · <a href="#نصب">نصب</a> · <a href="https://github.com/alirexo/instagram-comment-exporter-giveaway/issues">گزارش مشکل</a></p>
+  <p><a href="https://github.com/alirexo/instagram-comment-exporter-giveaway/releases/tag/v1.0.0">دانلود نسخهٔ آماده</a> · <a href="#نصب">نصب</a> · <a href="https://github.com/alirexo/instagram-comment-exporter-giveaway/issues">گزارش مشکل</a></p>
 </div>
 
 ![نمای فارسی افزونه با دادهٔ ساختگی](docs/assets/overview-fa.png)
@@ -115,6 +115,12 @@ python3 scripts/package.py
 
 برای افزودن ایران‌سنس دارای مجوز، اسکریپت `scripts/install-iransans.py` با آرگومان‌های `--regular`، `--bold` و `--license` آماده است؛ پس از افزودن فایل‌های خود، ZIP را دوباره بسازید.
 
+## بنر تبلیغاتی اختیاری
+
+پنل تلاش می‌کند تصویر `https://aliatabak.ir/ads/rexo-giveaway.png` را بارگذاری کند. فقط تصویر معتبر نمایش داده می‌شود؛ نبود تصویر، خطا یا مهلت ده‌ثانیه‌ای، کادر خالی ایجاد نمی‌کند. پس از سه ثانیه می‌توان تبلیغ را بست؛ تا پایان نشست فعلی مرورگر/افزونه بسته می‌ماند. دادهٔ کامنت و نتیجه به درخواست تصویر اضافه نمی‌شود؛ میزبان تصویر اطلاعات معمول درخواست شبکه را دریافت می‌کند.
+
+برای تغییر بنر، PNG را در همان مسیر سرور جایگزین کنید؛ تصویر افقی حدود **۱۲۰۰ × ۲۴۰ پیکسل** مناسب است. برای تغییر نشانی در نسخهٔ سفارشی، `AD_IMAGE_URL` در `extension/ad.js` را ویرایش کنید. تصویر لینک کلیکی و کد اجرایی از راه دور ندارد.
+
 ## برنامه‌نویس
 
 **علی اتابک — AliAtabak**
@@ -125,7 +131,7 @@ python3 scripts/package.py
 
 ## مجوز
 
-کد: [MIT](LICENSE). فونت وزیرمتن: [SIL Open Font License](extension/fonts/OFL.txt). نرم‌افزار مستقل است و وابستگی یا تأیید Instagram/Meta ندارد.
+کد اصلی پروژه: [مجوز اختصاصی استفادهٔ رایگان ReXo](LICENSE). نصب و استفادهٔ شخصی و کاری رایگان است؛ بازنشر، تغییر نام و استفادهٔ مجدد از کد اصلی به اجازهٔ کتبی نیاز دارد، با استثناهای ذکرشده در LICENSE. کد قابل‌مشاهده است، اما پروژه متن‌باز با مجوز آزاد نیست. مجوز اجزای جانبی جداست؛ [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) را ببینید. فونت وزیرمتن: [SIL Open Font License](extension/fonts/OFL.txt). نرم‌افزار مستقل است و وابستگی یا تأیید Instagram/Meta ندارد.
 
 <details>
 <summary>بررسی فایل واردشده در همان محل</summary>

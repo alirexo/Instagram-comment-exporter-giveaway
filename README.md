@@ -5,13 +5,13 @@
   <p>Excel &amp; JSON exports · Eligibility filters · Capped chances · Persian &amp; English</p>
   <p><strong>English</strong> · <a href="README.fa.md">فارسی</a></p>
   <p>
-    <img alt="Version 3.3.1" src="https://img.shields.io/badge/version-3.3.1-7054d8" />
+    <img alt="Version 1.0.0" src="https://img.shields.io/badge/version-1.0.0-7054d8" />
     <img alt="Manifest V3" src="https://img.shields.io/badge/Chrome-Manifest_V3-4285f4" />
-    <img alt="MIT license" src="https://img.shields.io/badge/license-MIT-29a383" />
+    <img alt="Custom free-use license" src="https://img.shields.io/badge/license-Custom_Free_Use-7054d8" />
     <img alt="Vanilla JavaScript" src="https://img.shields.io/badge/JavaScript-no_runtime_dependencies-f0c44e" />
   </p>
   <p>
-    <a href="https://github.com/alirexo/instagram-comment-exporter-giveaway/releases/tag/v3.3.1">Download release</a> ·
+    <a href="https://github.com/alirexo/instagram-comment-exporter-giveaway/releases/tag/v1.0.0">Download release</a> ·
     <a href="#installation">Install locally</a> ·
     <a href="https://github.com/alirexo/instagram-comment-exporter-giveaway/issues">Report an issue</a>
   </p>
@@ -126,17 +126,23 @@ To bundle your own appropriately licensed IRANSans webfonts, use `scripts/instal
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). Code comments are in English; Persian interface strings remain in the translation dictionaries. IRANSans is not bundled. Persian prefers a legally installed IRANSans font, otherwise packaged Vazirmatn. See the [font integration note](extension/fonts/IRANSans/README-FA.md).
 
+## Optional promotional banner
+
+The panel tries to load a static image from `https://aliatabak.ir/ads/rexo-giveaway.png`. It only shows the banner after a valid image loads, with no empty space on a missing/invalid image or ten-second timeout. Users can close it three seconds after display; dismissal lasts for the current browser/extension session. No comment data or results are attached to the image request, but the image host receives ordinary network request information. There is no click destination or remote executable code.
+
+To change the creative, replace that PNG on your server. A landscape image around **1200 × 240 px** works well. To change its address in a custom build, edit `AD_IMAGE_URL` in `extension/ad.js`. Do not remove the advertisement label or change the privacy disclosures without reviewing the resulting behavior.
+
 ## Developer
 
 **AliAtabak — علی اتابک**
 
 [GitHub](https://github.com/alirexo) · [LinkedIn](https://www.linkedin.com/in/ali-atabak-513886238/) · [Website](https://aliatabak.ir)
 
-If this project helps your workflow, consider starring it. Useful bug reports and small, tested contributions are welcome.
+If this project helps your workflow, consider starring it. Useful bug reports are welcome; code contributions need prior written permission.
 
 ## License
 
-Project code: [MIT](LICENSE). Vazirmatn: [SIL Open Font License](extension/fonts/OFL.txt). Independent software; not affiliated with, endorsed by, or sponsored by Instagram or Meta.
+Original project code: [ReXo Free Use Source-Available License](LICENSE), a custom proprietary license. Installation and personal/business use are free; redistribution, rebranding and reuse of the original code require written permission, subject to the exceptions in LICENSE. This is source-available software, not open-source software. Third-party components retain their own terms; see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md). Vazirmatn: [SIL Open Font License](extension/fonts/OFL.txt). Independent software; not affiliated with, endorsed by, or sponsored by Instagram or Meta.
 
 <details>
 <summary>Review an imported file without hunting for settings</summary>
