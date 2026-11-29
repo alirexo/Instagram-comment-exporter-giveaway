@@ -3,7 +3,10 @@
   <h1>ReXo Comment Exporter &amp; Giveaway</h1>
   <p><strong>From Instagram comments to a clear, configurable giveaway.</strong></p>
   <p>Excel &amp; JSON exports · Eligibility filters · Capped chances · Persian &amp; English</p>
-  <p><strong>English</strong> · <a href="README.fa.md">فارسی</a></p>
+  <p>
+    <a href="README.md"><img src="docs/assets/buttons/language-en-active.svg" alt="🇬🇧 English" width="145" height="40" /></a>
+    <a href="README.fa.md"><img src="docs/assets/buttons/language-fa.svg" alt="🇮🇷 فارسی" width="145" height="40" /></a>
+  </p>
   <p>
     <img alt="Version 1.0.0" src="https://img.shields.io/badge/version-1.0.0-7054d8" />
     <img alt="Manifest V3" src="https://img.shields.io/badge/Chrome-Manifest_V3-4285f4" />
@@ -134,9 +137,12 @@ To change the creative, replace that PNG on your server. A landscape image aroun
 
 ## Developer
 
-**AliAtabak — علی اتابک**
-
-[GitHub](https://github.com/alirexo) · [LinkedIn](https://www.linkedin.com/in/ali-atabak-513886238/) · [Website](https://aliatabak.ir)
+<p align="center"><strong>AliAtabak — علی اتابک</strong></p>
+<p align="center">
+  <a href="https://github.com/alirexo"><img src="docs/assets/buttons/github.svg" alt="GitHub — alirexo" width="140" height="40" /></a>
+  <a href="https://www.linkedin.com/in/ali-atabak-513886238/"><img src="docs/assets/buttons/linkedin.svg" alt="LinkedIn — Ali Atabak" width="150" height="40" /></a>
+  <a href="https://aliatabak.ir/"><img src="docs/assets/buttons/website.svg" alt="Website — aliatabak.ir" width="145" height="40" /></a>
+</p>
 
 If this project helps your workflow, consider starring it. Useful bug reports are welcome; code contributions need prior written permission.
 

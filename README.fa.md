@@ -3,7 +3,10 @@
   <h1>ReXo Comment Exporter &amp; Giveaway</h1>
   <p><strong>استخراج کامنت و برگزاری قرعه‌کشی، در مرورگر شما</strong></p>
   <p>خروجی Excel و JSON · شرط‌های قابل‌تنظیم · سقف شانس · فارسی و انگلیسی</p>
-  <p><a href="README.md">English</a> · <strong>فارسی</strong></p>
+  <p>
+    <a href="README.md"><img src="docs/assets/buttons/language-en.svg" alt="🇬🇧 English" width="145" height="40" /></a>
+    <a href="README.fa.md"><img src="docs/assets/buttons/language-fa-active.svg" alt="🇮🇷 فارسی" width="145" height="40" /></a>
+  </p>
   <p>
     <img alt="نسخه ۱.۰.۰" src="https://img.shields.io/badge/version-1.0.0-7054d8" />
     <img alt="Manifest V3" src="https://img.shields.io/badge/Chrome-Manifest_V3-4285f4" />
@@ -123,11 +126,14 @@ python3 scripts/package.py
 
 ## برنامه‌نویس
 
-**علی اتابک — AliAtabak**
+<p align="center"><strong>علی اتابک — AliAtabak</strong></p>
+<p align="center">
+  <a href="https://github.com/alirexo"><img src="docs/assets/buttons/github.svg" alt="GitHub — alirexo" width="140" height="40" /></a>
+  <a href="https://www.linkedin.com/in/ali-atabak-513886238/"><img src="docs/assets/buttons/linkedin.svg" alt="LinkedIn — Ali Atabak" width="150" height="40" /></a>
+  <a href="https://aliatabak.ir/"><img src="docs/assets/buttons/website.svg" alt="Website — aliatabak.ir" width="145" height="40" /></a>
+</p>
 
-[GitHub](https://github.com/alirexo) · [LinkedIn](https://www.linkedin.com/in/ali-atabak-513886238/) · [وب‌سایت](https://aliatabak.ir)
-
-اگر پروژه برای شما مفید است، ثبت Star به دیده‌شدن آن کمک می‌کند. گزارش خطا و مشارکت‌های کوچک و بررسی‌شده پذیرفته می‌شوند.
+اگر پروژه برای شما مفید است، ثبت Star به دیده‌شدن آن کمک می‌کند. گزارش خطا پذیرفته می‌شود؛ مشارکت کدی نیازمند هماهنگی و اجازهٔ کتبی قبلی است.
 
 ## مجوز
 
