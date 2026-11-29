@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="ReXo RX">
+  <defs><linearGradient id="tile" x1="8" y1="4" x2="119" y2="128" gradientUnits="userSpaceOnUse"><stop stop-color="#8c69ed"/><stop offset=".52" stop-color="#7050d6"/><stop offset="1" stop-color="#3c266c"/></linearGradient></defs>
+  <rect x="4" y="4" width="120" height="120" rx="30" fill="url(#tile)"/>
+  <rect x="4.5" y="4.5" width="119" height="119" rx="29.5" fill="none" stroke="#ffffff" stroke-opacity=".16"/>
+  <path d="M28 90V37H46C66 37 66 65 46 65H28M45 65L63 90" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M75 37L103 90M103 37L75 90" fill="none" stroke="#e2d6ff" stroke-width="9" stroke-linecap="round"/>
+</svg>

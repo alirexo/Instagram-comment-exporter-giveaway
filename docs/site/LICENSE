@@ -1,0 +1,59 @@
+ReXo Free Use Source-Available License 1.0 (Custom License)
+
+Copyright (c) 2026 Ali Atabak (AliAtabak / ReXo).
+All rights reserved except for the permissions expressly granted below.
+
+This is a custom proprietary, source-available license, not an open-source
+license. It covers the original ReXo code, documentation and original branding
+(the "Software") to the extent the Licensor holds the relevant rights.
+
+1. Free use and necessary copies
+You may download, install and run an official copy of the Software, without a
+license fee, for personal or business activities, including your own giveaways.
+You may make the copies reasonably necessary for your own installation and
+backup. You may view and study the source. You may make private configuration
+changes expressly documented by the Licensor for your own installations.
+Ownership of your input data and exported results is not transferred to the
+Licensor; this license does not restrict sharing your own lawful output data.
+
+2. Reserved rights
+Except as permitted in section 1, required by applicable law, or covered by
+section 4, you must obtain the Licensor's prior written permission before:
+(a) redistributing, republishing, selling, renting or sublicensing the Software
+    or substantial portions of its original code;
+(b) incorporating its original code into another product or service;
+(c) publishing or distributing modified, renamed or rebranded versions; or
+(d) creating other derivative works beyond the private configuration changes
+    permitted in section 1.
+Do not remove or replace the original copyright, license or author notices,
+or imply ownership of or endorsement by the Licensor. Linking users to the
+official repository or release is permitted and encouraged.
+
+3. Separate third-party rights
+Third-party materials remain subject to their own licenses. In particular,
+Vazirmatn is licensed under the SIL Open Font License 1.1 in fonts/OFL.txt
+(relative to the extension folder). This license does not replace or restrict
+rights granted by those separate licenses. See THIRD-PARTY-NOTICES.md.
+
+4. Platform rights and previous grants
+Nothing in this license withdraws rights separately granted under GitHub's
+Terms of Service, including viewing and forking public repositories within
+GitHub as allowed by those terms. Such platform rights are not permission
+from this license to sell, rebrand or otherwise reuse the original code.
+Nothing here removes non-waivable statutory rights or changes licenses
+already granted for earlier copies. This license does not retroactively
+revoke a previous valid license grant.
+
+5. Warranty and responsibility
+To the maximum extent permitted by applicable law, the Software is provided
+"AS IS", without warranties, and the Licensor is not liable for damages arising
+from its use. Users remain responsible for their data permissions, giveaway
+rules, account access and compliance with applicable platform requirements.
+
+6. Permissions and ownership
+For additional permissions, contact Ali Atabak through:
+https://github.com/alirexo
+https://aliatabak.ir
+The Licensor retains all rights not expressly granted. Submitting a bug report
+does not transfer ownership of your contribution. Code contributions require
+prior written agreement on permission and licensing.

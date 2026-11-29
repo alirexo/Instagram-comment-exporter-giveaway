@@ -1,0 +1,4 @@
+/* The commercial font binary is not included. Uses a legally installed IRANSans font when available.
+   To bundle licensed webfonts, follow fonts/IRANSans/README-FA.md. */
+@font-face{font-family:IRANSans;src:local('IRANSansX'),local('IRANSans'),local('IRANSansWeb'),local('IRANSansXFaNum'),local('IRANSansWeb(FaNum)');font-weight:400;font-display:swap}
+@font-face{font-family:IRANSans;src:local('IRANSansX Bold'),local('IRANSans Bold'),local('IRANSansWeb Bold'),local('IRANSansXFaNum Bold');font-weight:600 900;font-display:swap}
