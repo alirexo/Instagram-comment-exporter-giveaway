@@ -126,18 +126,18 @@ python3 scripts/package.py
 
 ## برنامه‌نویس
 
-<p align="center"><strong>علی اتابک — AliAtabak</strong></p>
+<p align="center"><strong>علی اتابک — Ali Atabak</strong></p>
 <p align="center">
-  <a href="https://github.com/alirexo"><img src="docs/assets/buttons/github.svg" alt="GitHub — alirexo" width="140" height="40" /></a>
+  <a href="https://github.com/alirexo"><img src="docs/assets/buttons/github.svg" alt="GitHub — Ali Atabak" width="140" height="40" /></a>
   <a href="https://www.linkedin.com/in/ali-atabak-513886238/"><img src="docs/assets/buttons/linkedin.svg" alt="LinkedIn — Ali Atabak" width="150" height="40" /></a>
-  <a href="https://aliatabak.ir/"><img src="docs/assets/buttons/website.svg" alt="Website — aliatabak.ir" width="145" height="40" /></a>
+  <a href="https://aliatabak.ir/"><img src="docs/assets/buttons/website.svg" alt="Website — Ali Atabak" width="145" height="40" /></a>
 </p>
 
 اگر پروژه برای شما مفید است، ثبت Star به دیده‌شدن آن کمک می‌کند. گزارش خطا پذیرفته می‌شود؛ مشارکت کدی نیازمند هماهنگی و اجازهٔ کتبی قبلی است.
 
 ## مجوز
 
-کد اصلی پروژه: [مجوز اختصاصی استفادهٔ رایگان ReXo](LICENSE). نصب و استفادهٔ شخصی و کاری رایگان است؛ بازنشر، تغییر نام و استفادهٔ مجدد از کد اصلی به اجازهٔ کتبی نیاز دارد، با استثناهای ذکرشده در LICENSE. کد قابل‌مشاهده است، اما پروژه متن‌باز با مجوز آزاد نیست. مجوز اجزای جانبی جداست؛ [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) را ببینید. فونت وزیرمتن: [SIL Open Font License](extension/fonts/OFL.txt). نرم‌افزار مستقل است و وابستگی یا تأیید Instagram/Meta ندارد.
+کد اصلی پروژه: [مجوز اختصاصی استفادهٔ رایگان](LICENSE). نصب و استفادهٔ شخصی و کاری رایگان است؛ بازنشر، تغییر نام و استفادهٔ مجدد از کد اصلی به اجازهٔ کتبی نیاز دارد، با استثناهای ذکرشده در LICENSE. کد قابل‌مشاهده است، اما پروژه متن‌باز با مجوز آزاد نیست. مجوز اجزای جانبی جداست؛ [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) را ببینید. فونت وزیرمتن: [SIL Open Font License](extension/fonts/OFL.txt). نرم‌افزار مستقل است و وابستگی یا تأیید Instagram/Meta ندارد.
 
 <details>
 <summary>بررسی فایل واردشده در همان محل</summary>

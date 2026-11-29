@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="docs/assets/logo.png" width="86" alt="ReXo RX logo" />
+  <img src="docs/assets/logo.png" width="86" alt="ReXo Comment Exporter &amp; Giveaway logo" />
   <h1>ReXo Comment Exporter &amp; Giveaway</h1>
   <p><strong>From Instagram comments to a clear, configurable giveaway.</strong></p>
   <p>Excel &amp; JSON exports · Eligibility filters · Capped chances · Persian &amp; English</p>
@@ -26,7 +26,7 @@
 
 ## What it does
 
-ReXo is a desktop Chrome/Edge extension for managing a comment-based giveaway in your own browser. Add a post or Reel, review participant totals, export the dataset, apply eligibility rules and select unique winners.
+ReXo Comment Exporter & Giveaway is a desktop Chrome/Edge extension for managing a comment-based giveaway in your own browser. Add a post or Reel, review participant totals, export the dataset, apply eligibility rules and select unique winners.
 
 | Feature | Details |
 | --- | --- |
@@ -137,18 +137,18 @@ To change the creative, replace that PNG on your server. A landscape image aroun
 
 ## Developer
 
-<p align="center"><strong>AliAtabak — علی اتابک</strong></p>
+<p align="center"><strong>Ali Atabak — علی اتابک</strong></p>
 <p align="center">
-  <a href="https://github.com/alirexo"><img src="docs/assets/buttons/github.svg" alt="GitHub — alirexo" width="140" height="40" /></a>
+  <a href="https://github.com/alirexo"><img src="docs/assets/buttons/github.svg" alt="GitHub — Ali Atabak" width="140" height="40" /></a>
   <a href="https://www.linkedin.com/in/ali-atabak-513886238/"><img src="docs/assets/buttons/linkedin.svg" alt="LinkedIn — Ali Atabak" width="150" height="40" /></a>
-  <a href="https://aliatabak.ir/"><img src="docs/assets/buttons/website.svg" alt="Website — aliatabak.ir" width="145" height="40" /></a>
+  <a href="https://aliatabak.ir/"><img src="docs/assets/buttons/website.svg" alt="Website — Ali Atabak" width="145" height="40" /></a>
 </p>
 
 If this project helps your workflow, consider starring it. Useful bug reports are welcome; code contributions need prior written permission.
 
 ## License
 
-Original project code: [ReXo Free Use Source-Available License](LICENSE), a custom proprietary license. Installation and personal/business use are free; redistribution, rebranding and reuse of the original code require written permission, subject to the exceptions in LICENSE. This is source-available software, not open-source software. Third-party components retain their own terms; see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md). Vazirmatn: [SIL Open Font License](extension/fonts/OFL.txt). Independent software; not affiliated with, endorsed by, or sponsored by Instagram or Meta.
+Original project code: [Custom free-use source-available license](LICENSE), a custom proprietary license. Installation and personal/business use are free; redistribution, rebranding and reuse of the original code require written permission, subject to the exceptions in LICENSE. This is source-available software, not open-source software. Third-party components retain their own terms; see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md). Vazirmatn: [SIL Open Font License](extension/fonts/OFL.txt). Independent software; not affiliated with, endorsed by, or sponsored by Instagram or Meta.
 
 <details>
 <summary>Review an imported file without hunting for settings</summary>
