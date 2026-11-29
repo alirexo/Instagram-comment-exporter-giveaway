@@ -16,3 +16,5 @@ Vazirmatn remains under the SIL Open Font License 1.1.
 Synthetic integration and browser tests were run. Real signed-in Instagram
 collection has not been validated in this release. Save JSON before extension
 reload or browser restart because working datasets are temporary.
+
+Presentation updates before publication: local flag/language and social buttons in both README files; neutral default profile pictures replace initials; refreshed synthetic demo screenshots; a 1200×240 animated banner is supplied separately in the full project package.

@@ -1,8 +1,8 @@
 # محل تک‌تک فایل‌ها در مخزن
 
-مسیرها نسبت به ریشهٔ GitHub هستند. فایل‌ها را با همین ساختار آپلود کن؛ هیچ نیازی به جابه‌جایی فایل‌های JavaScript یا تصاویر به ریشه نیست.
+مسیرها نسبت به ریشهٔ GitHub هستند؛ پوشه‌ها و فایل‌ها را با همین ساختار آپلود کنید.
 
-| فایل در پوشهٔ آماده | مسیر نهایی در GitHub |
+| فایل در بسته | مسیر در مخزن |
 | --- | --- |
 | `.github/ISSUE_TEMPLATE/bug_report.yml` | `/.github/ISSUE_TEMPLATE/bug_report.yml` |
 | `.github/PULL_REQUEST_TEMPLATE.md` | `/.github/PULL_REQUEST_TEMPLATE.md` |
@@ -17,6 +17,13 @@
 | `docs/GITHUB-PUBLISHING-FA.md` | `/docs/GITHUB-PUBLISHING-FA.md` |
 | `docs/LICENSE-GUIDE-FA.md` | `/docs/LICENSE-GUIDE-FA.md` |
 | `docs/RELEASE-NOTES-EN.md` | `/docs/RELEASE-NOTES-EN.md` |
+| `docs/assets/buttons/github.svg` | `/docs/assets/buttons/github.svg` |
+| `docs/assets/buttons/language-en-active.svg` | `/docs/assets/buttons/language-en-active.svg` |
+| `docs/assets/buttons/language-en.svg` | `/docs/assets/buttons/language-en.svg` |
+| `docs/assets/buttons/language-fa-active.svg` | `/docs/assets/buttons/language-fa-active.svg` |
+| `docs/assets/buttons/language-fa.svg` | `/docs/assets/buttons/language-fa.svg` |
+| `docs/assets/buttons/linkedin.svg` | `/docs/assets/buttons/linkedin.svg` |
+| `docs/assets/buttons/website.svg` | `/docs/assets/buttons/website.svg` |
 | `docs/assets/developer-en.png` | `/docs/assets/developer-en.png` |
 | `docs/assets/developer-fa.png` | `/docs/assets/developer-fa.png` |
 | `docs/assets/giveaway-en.png` | `/docs/assets/giveaway-en.png` |
@@ -60,6 +67,7 @@
 | `extension/fonts/iransans.css` | `/extension/fonts/iransans.css` |
 | `extension/guide.css` | `/extension/guide.css` |
 | `extension/i18n.js` | `/extension/i18n.js` |
+| `extension/icons/avatar-default.svg` | `/extension/icons/avatar-default.svg` |
 | `extension/icons/icon-128.png` | `/extension/icons/icon-128.png` |
 | `extension/icons/icon-16.png` | `/extension/icons/icon-16.png` |
 | `extension/icons/icon-24.png` | `/extension/icons/icon-24.png` |
